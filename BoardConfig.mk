@@ -7,7 +7,7 @@
 # Include the common OEM chipset BoardConfig.
 include device/oneplus/sm7250-common/BoardConfigCommon.mk
 
-DEVICE_PATH := device/oneplus/ebba
+DEVICE_PATH := device/oppo/ciri
 
 # Display
 TARGET_SCREEN_DENSITY := 450
@@ -36,4 +36,4 @@ TARGET_RECOVERY_UI_MARGIN_HEIGHT := 103
 VENDOR_SECURITY_PATCH := 2026-01-01
 
 # Include the proprietary files BoardConfig.
-include vendor/oneplus/ebba/BoardConfigVendor.mk
+include vendor/oppo/ciri/BoardConfigVendor.mk

@@ -64,4 +64,4 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, device/oneplus/sm7250-common/common.mk)
 
 # Inherit from the proprietary files makefile.
-$(call inherit-product, vendor/oneplus/ebba/ebba-vendor.mk)
+$(call inherit-product, vendor/oppo/ciri/ciri-vendor.mk)
