@@ -29,9 +29,7 @@ TARGET_SCREEN_WIDTH := 1080
 # Device init scripts
 PRODUCT_PACKAGES += \
     fstab.qcom \
-    fstab.qcom.ramdisk \
-    init.oplus.hw.rc \
-    init.oplus.hw.recovery.rc
+    fstab.qcom.ramdisk
 
 # Face unlock
 PRODUCT_PACKAGES += \
