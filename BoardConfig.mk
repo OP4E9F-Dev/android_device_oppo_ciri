@@ -9,6 +9,9 @@ include device/oneplus/sm7250-common/BoardConfigCommon.mk
 
 DEVICE_PATH := device/oppo/ciri
 
+# A/B
+AB_OTA_UPDATER := false
+
 # Display
 TARGET_SCREEN_DENSITY := 450
 
