@@ -70,6 +70,8 @@ def blob_fixup_nop_call(
 blob_fixups: blob_fixups_user_type = {
     'odm/lib64/libarc_eis_custom.so': blob_fixup()
         .replace_needed('libarc_eis_custom_20127.so', 'libarc_eis_custom.so'),
+    'odm/lib64/libaps_frame_registration.so': blob_fixup()
+        .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
     'vendor/lib64/hw/camera.qcom.so': blob_fixup()
         .add_needed('libcamera_metadata_shim.so'),
     'vendor/lib64/hw/com.qti.chi.override.so': blob_fixup()
