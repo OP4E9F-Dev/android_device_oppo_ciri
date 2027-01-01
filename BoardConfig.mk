@@ -33,7 +33,7 @@ TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/init/fstab.qcom
 TARGET_RECOVERY_UI_MARGIN_HEIGHT := 103
 
 # Security
-VENDOR_SECURITY_PATCH := 2026-01-01
+VENDOR_SECURITY_PATCH := 2025-05-01
 
 # Include the proprietary files BoardConfig.
 include vendor/oppo/ciri/BoardConfigVendor.mk

@@ -68,24 +68,15 @@ def blob_fixup_nop_call(
         break
 
 blob_fixups: blob_fixups_user_type = {
-    'vendor/lib64/hw/com.qti.chi.override.bitra.so': blob_fixup()
-        .add_needed('libcamera_metadata_shim.so')
+    'vendor/lib64/hw/camera.qcom.so': blob_fixup()
+        .add_needed('libcamera_metadata_shim.so'),
+    'vendor/lib64/hw/com.qti.chi.override.so': blob_fixup()
         .binary_regex_replace(b'com.oem.autotest', b'\x00om.oem.autotest'),
-    ('vendor/lib64/libarcsoft_hta.so', 'vendor/lib64/libarcsoft_superportrait.so', 'vendor/lib64/libarcsoft_hdrplus_hvx_stub.so', 'vendor/lib64/libarcsoft_mfsr_frt.so', 'vendor/lib64/libarcsoft_dualcam_refocus_preview.so', 'vendor/lib64/libarcsoft_dualcam_refocus_preview_ir.so'): blob_fixup()
-        .clear_symbol_version('remote_handle_close')
-        .clear_symbol_version('remote_handle_invoke')
-        .clear_symbol_version('remote_handle_open')
-        .clear_symbol_version('remote_register_buf_attr')
-        .clear_symbol_version('remote_register_buf'),
-    'vendor/lib64/libarcsoft_super_night_raw.so': blob_fixup()
-        .clear_symbol_version('remote_register_buf'),
     'vendor/lib64/sensors.ssc.so': blob_fixup()
         .binary_regex_replace(b'qti.sensor.wise_light', b'android.sensor.light\x00')
         .sig_replace('F1 E9 D3 84 52 49 3F A0 72', 'F1 A9 00 80 52 09 00 A0 72'),
     'vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so': blob_fixup()
-        .call(blob_fixup_nop_call, 'bl', '__cfi_check', '_ZN7android8hardware22configureRpcThreadpoolEmb@plt'),
-    'vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.bitra.so': blob_fixup()
-        .sig_replace('CF 0A 00 94', '1F 20 03 D5'),
+        .sig_replace('AB 0B 00 94', '1F 20 03 D5'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
