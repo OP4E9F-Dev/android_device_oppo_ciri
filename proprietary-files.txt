@@ -284,11 +284,6 @@ vendor/firmware/lagoon_ipa_fws.mdt
 vendor/bin/hw/android.hardware.keymaster@4.1-service-qti
 vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc
 
-# NFC
-odm/etc/nfc/libnfc-nci.conf_20813:vendor/etc/libnfc-nci.conf
-odm/etc/nfc/libnfc-nxp.conf_20813:vendor/etc/libnfc-nxp.conf
-odm/lib/libpn553_fw.so:vendor/lib64/libpn553_fw.so
-
 # RIL
 vendor/bin/rmt_storage
 
